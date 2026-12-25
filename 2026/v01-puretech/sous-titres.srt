@@ -1,0 +1,843 @@
+1
+00:00:00,050 --> 00:00:01,970
+Ce petit moteur peut finir en casse
+
+2
+00:00:01,970 --> 00:00:03,010
+moteur…
+
+3
+00:00:03,010 --> 00:00:04,700
+mais pas toujours.
+
+4
+00:00:09,933 --> 00:00:14,013
+Une 208, une C3 ou un 3008 d'occasion,
+
+5
+00:00:14,013 --> 00:00:16,053
+pas cher, peu de kilomètres…
+
+6
+00:00:16,053 --> 00:00:19,053
+et sous le capot, un 1.2 PureTech.
+
+7
+00:00:19,053 --> 00:00:20,413
+Tu as sûrement entendu que c'est
+
+8
+00:00:20,413 --> 00:00:21,773
+le moteur à éviter.
+
+9
+00:00:21,773 --> 00:00:23,800
+Alors, faut-il vraiment le fuir
+
+10
+00:00:23,800 --> 00:00:24,173
+?
+
+11
+00:00:24,173 --> 00:00:25,293
+Pas forcément.
+
+12
+00:00:25,293 --> 00:00:26,973
+Dans cette vidéo, on voit le vrai
+
+13
+00:00:26,973 --> 00:00:29,133
+problème, les modèles concernés,
+
+14
+00:00:29,133 --> 00:00:30,973
+la garantie dont beaucoup de vendeurs
+
+15
+00:00:30,973 --> 00:00:32,973
+ne parlent pas, et les vérifications
+
+16
+00:00:32,973 --> 00:00:34,653
+à faire avant de signer.
+
+17
+00:00:34,653 --> 00:00:36,013
+Reste jusqu'au bout :
+
+18
+00:00:36,013 --> 00:00:37,533
+la dernière question à poser au
+
+19
+00:00:37,533 --> 00:00:39,213
+vendeur peut t'éviter une très
+
+20
+00:00:39,213 --> 00:00:40,581
+grosse facture.
+
+21
+00:00:40,581 --> 00:00:43,631
+D'abord, c'est quoi, le 1.2 PureTech
+
+22
+00:00:44,101 --> 00:00:44,154
+?
+
+23
+00:00:44,154 --> 00:00:45,861
+C'est un petit moteur essence à
+
+24
+00:00:45,861 --> 00:00:48,021
+trois cylindres du groupe Stellantis,
+
+25
+00:00:48,021 --> 00:00:49,821
+monté pendant des années sur des
+
+26
+00:00:49,821 --> 00:00:51,461
+Peugeot, des Citroën,
+
+27
+00:00:51,461 --> 00:00:53,488
+des DS et des Opel.
+
+28
+00:00:53,488 --> 00:00:55,701
+Sur le papier, il a tout pour plaire
+
+29
+00:00:55,701 --> 00:00:55,781
+:
+
+30
+00:00:55,781 --> 00:00:58,301
+léger, sobre, agréable en ville
+
+31
+00:00:58,301 --> 00:00:59,808
+comme sur la route.
+
+32
+00:00:59,808 --> 00:01:02,817
+Le souci est caché à l'intérieur.
+
+33
+00:01:02,817 --> 00:01:04,337
+Sur la plupart des moteurs,
+
+34
+00:01:04,337 --> 00:01:06,057
+la courroie de distribution tourne
+
+35
+00:01:06,057 --> 00:01:07,217
+au sec.
+
+36
+00:01:07,217 --> 00:01:09,417
+Sur le PureTech des premières générations,
+
+37
+00:01:09,417 --> 00:01:11,137
+elle baigne dans l'huile moteur
+
+38
+00:01:11,137 --> 00:01:11,244
+:
+
+39
+00:01:11,244 --> 00:01:13,377
+on parle de courroie humide.
+
+40
+00:01:13,377 --> 00:01:14,977
+Le but, c'était de la faire durer
+
+41
+00:01:14,977 --> 00:01:16,697
+plus longtemps et d'avoir un moteur
+
+42
+00:01:16,697 --> 00:01:18,310
+plus silencieux.
+
+43
+00:01:18,310 --> 00:01:19,897
+Mais sur beaucoup de voitures,
+
+44
+00:01:19,897 --> 00:01:21,337
+cette courroie s'est dégradée trop
+
+45
+00:01:21,337 --> 00:01:22,017
+tôt.
+
+46
+00:01:22,017 --> 00:01:24,097
+Elle s'abîme, elle s'effrite,
+
+47
+00:01:24,097 --> 00:01:25,590
+et ses petits morceaux partent
+
+48
+00:01:25,590 --> 00:01:26,986
+dans l'huile.
+
+49
+00:01:26,986 --> 00:01:28,946
+Et là, ça devient grave.
+
+50
+00:01:28,946 --> 00:01:31,146
+Ces débris peuvent boucher la crépine,
+
+51
+00:01:31,146 --> 00:01:32,693
+le petit filtre qui permet à la
+
+52
+00:01:32,693 --> 00:01:34,466
+pompe d'aspirer l'huile.
+
+53
+00:01:34,466 --> 00:01:35,839
+Moins d'huile qui circule,
+
+54
+00:01:35,839 --> 00:01:37,346
+c'est une pression qui chute,
+
+55
+00:01:37,346 --> 00:01:38,866
+un voyant qui s'allume…
+
+56
+00:01:38,866 --> 00:01:40,186
+et dans le pire des cas,
+
+57
+00:01:40,186 --> 00:01:41,746
+un moteur qui casse.
+
+58
+00:01:41,746 --> 00:01:43,786
+En plus, certains PureTech consomment
+
+59
+00:01:43,786 --> 00:01:44,826
+trop d'huile.
+
+60
+00:01:44,826 --> 00:01:46,746
+Si personne ne surveille le niveau,
+
+61
+00:01:46,746 --> 00:01:49,144
+le moteur finit par s'abîmer.
+
+62
+00:01:49,144 --> 00:01:51,064
+Quels modèles sont concernés ?
+
+63
+00:01:51,064 --> 00:01:52,984
+Sur Critic'auto, on en a recensé
+
+64
+00:01:52,984 --> 00:01:54,744
+vingt-six, chez Peugeot,
+
+65
+00:01:54,744 --> 00:01:56,624
+Citroën et DS.
+
+66
+00:01:56,624 --> 00:01:57,704
+Chez Peugeot :
+
+67
+00:01:57,704 --> 00:02:00,984
+la 108, la 208, la 2008,
+
+68
+00:02:00,984 --> 00:02:04,744
+la 308, le 3008, le 5008,
+
+69
+00:02:04,744 --> 00:02:07,224
+la 508 et le Partner.
+
+70
+00:02:07,224 --> 00:02:08,424
+Chez Citroën :
+
+71
+00:02:08,424 --> 00:02:11,704
+la C1, la C3, la C3 Aircross,
+
+72
+00:02:11,704 --> 00:02:14,264
+la C3 Picasso, les C4,
+
+73
+00:02:14,264 --> 00:02:16,584
+C4 Picasso et SpaceTourer,
+
+74
+00:02:16,584 --> 00:02:18,944
+la C5 Aircross et le Berlingo.
+
+75
+00:02:18,944 --> 00:02:21,384
+Et chez DS, la DS 7.
+
+76
+00:02:21,384 --> 00:02:23,224
+Sur nos fiches, ce défaut de courroie
+
+77
+00:02:23,224 --> 00:02:26,270
+est classé critique pour les vingt-six.
+
+78
+00:02:26,270 --> 00:02:28,470
+Maintenant, la bonne nouvelle.
+
+79
+00:02:28,470 --> 00:02:30,310
+Face aux pannes, Stellantis a mis
+
+80
+00:02:30,310 --> 00:02:33,070
+en place en mars 2024 une extension
+
+81
+00:02:33,070 --> 00:02:35,230
+de garantie sur les anciennes générations
+
+82
+00:02:35,230 --> 00:02:36,510
+de PureTech.
+
+83
+00:02:36,510 --> 00:02:38,857
+D'après le site officiel de Stellantis,
+
+84
+00:02:38,857 --> 00:02:40,590
+elle couvre la consommation d'huile
+
+85
+00:02:40,590 --> 00:02:42,710
+excessive et l'usure prématurée
+
+86
+00:02:42,710 --> 00:02:45,150
+de la courroie, pièces et main-d'œuvre,
+
+87
+00:02:45,150 --> 00:02:47,070
+jusqu'à dix ans ou cent quatre-vingt
+
+88
+00:02:47,070 --> 00:02:48,430
+mille kilomètres.
+
+89
+00:02:48,430 --> 00:02:50,830
+Mais attention, c'est sous conditions.
+
+90
+00:02:50,830 --> 00:02:52,070
+La principale :
+
+91
+00:02:52,070 --> 00:02:53,950
+un entretien suivi selon le plan
+
+92
+00:02:53,950 --> 00:02:55,230
+du constructeur.
+
+93
+00:02:55,230 --> 00:02:57,150
+Une voiture sans factures d'entretien
+
+94
+00:02:57,150 --> 00:02:59,070
+risque de ne pas être prise en
+
+95
+00:02:59,070 --> 00:03:00,130
+charge.
+
+96
+00:03:00,130 --> 00:03:01,677
+Deuxième bonne nouvelle :
+
+97
+00:03:01,677 --> 00:03:03,730
+le problème a été traité.
+
+98
+00:03:03,730 --> 00:03:05,650
+La courroie a encore été modifiée
+
+99
+00:03:05,650 --> 00:03:07,970
+en usine en juin 2022,
+
+100
+00:03:07,970 --> 00:03:10,690
+et depuis 2023, une nouvelle génération
+
+101
+00:03:10,690 --> 00:03:12,620
+du moteur utilise une chaîne de
+
+102
+00:03:13,050 --> 00:03:13,810
+distribution.
+
+103
+00:03:13,810 --> 00:03:15,690
+Chez Peugeot, ce moteur ne s'appelle
+
+104
+00:03:15,690 --> 00:03:17,303
+même plus PureTech.
+
+105
+00:03:17,303 --> 00:03:19,117
+Elle a eu quelques soucis de jeunesse,
+
+106
+00:03:19,117 --> 00:03:21,570
+que Stellantis dit avoir corrigés.
+
+107
+00:03:21,570 --> 00:03:22,890
+Et attention :
+
+108
+00:03:22,890 --> 00:03:24,530
+pendant un temps, l'ancien moteur
+
+109
+00:03:24,530 --> 00:03:26,130
+à courroie est resté monté sur
+
+110
+00:03:26,130 --> 00:03:28,290
+certaines versions à boîte manuelle.
+
+111
+00:03:28,290 --> 00:03:29,850
+Donc ne te fie pas seulement à
+
+112
+00:03:29,850 --> 00:03:30,610
+l'année :
+
+113
+00:03:30,610 --> 00:03:32,293
+vérifie.
+
+114
+00:03:32,293 --> 00:03:33,733
+Comment savoir si la voiture que
+
+115
+00:03:33,733 --> 00:03:35,413
+tu regardes a l'ancien moteur à
+
+116
+00:03:35,413 --> 00:03:36,826
+courroie ?
+
+117
+00:03:36,826 --> 00:03:38,853
+Demande au vendeur la date de première
+
+118
+00:03:38,853 --> 00:03:41,093
+mise en circulation et le nom exact
+
+119
+00:03:41,093 --> 00:03:42,880
+de la motorisation.
+
+120
+00:03:42,880 --> 00:03:44,693
+Ensuite, appelle un concessionnaire
+
+121
+00:03:44,693 --> 00:03:47,493
+de la marque avec le numéro VIN,
+
+122
+00:03:47,493 --> 00:03:49,546
+qui figure sur la carte grise.
+
+123
+00:03:49,546 --> 00:03:51,253
+En général, il peut te dire quel
+
+124
+00:03:51,253 --> 00:03:53,626
+moteur est monté, et si des interventions
+
+125
+00:03:53,626 --> 00:03:55,333
+sous garantie ont déjà été faites
+
+126
+00:03:55,333 --> 00:03:56,746
+sur la voiture.
+
+127
+00:03:56,746 --> 00:03:58,266
+Deux minutes au téléphone qui peuvent
+
+128
+00:03:58,266 --> 00:04:00,773
+t'éviter une mauvaise surprise.
+
+129
+00:04:00,773 --> 00:04:02,853
+Alors, concrètement, voici les
+
+130
+00:04:02,853 --> 00:04:04,733
+quatre vérifications à faire avant
+
+131
+00:04:04,733 --> 00:04:07,093
+d'acheter un PureTech d'occasion.
+
+132
+00:04:07,093 --> 00:04:07,760
+Un :
+
+133
+00:04:07,760 --> 00:04:09,173
+les factures.
+
+134
+00:04:09,173 --> 00:04:11,333
+Demande toutes les factures d'entretien.
+
+135
+00:04:11,333 --> 00:04:13,280
+Tu veux voir des vidanges régulières,
+
+136
+00:04:13,280 --> 00:04:14,813
+au bon rythme et avec la bonne
+
+137
+00:04:14,813 --> 00:04:15,653
+huile.
+
+138
+00:04:15,653 --> 00:04:17,413
+Pas de factures, c'est la garantie
+
+139
+00:04:17,413 --> 00:04:18,293
+qui saute :
+
+140
+00:04:18,293 --> 00:04:21,013
+négocie fort, ou passe ton chemin.
+
+141
+00:04:21,013 --> 00:04:21,653
+Deux :
+
+142
+00:04:21,653 --> 00:04:22,933
+la courroie.
+
+143
+00:04:22,933 --> 00:04:24,773
+Demande si elle a déjà été changée,
+
+144
+00:04:24,773 --> 00:04:27,093
+quand, et à quel kilométrage.
+
+145
+00:04:27,093 --> 00:04:28,853
+Demande aussi si son état a été
+
+146
+00:04:28,853 --> 00:04:31,253
+contrôlé lors des derniers entretiens.
+
+147
+00:04:31,253 --> 00:04:32,013
+Trois :
+
+148
+00:04:32,013 --> 00:04:33,013
+l'huile.
+
+149
+00:04:33,013 --> 00:04:35,093
+Moteur froid, sur un sol plat,
+
+150
+00:04:35,093 --> 00:04:36,293
+sors la jauge.
+
+151
+00:04:36,293 --> 00:04:37,893
+Un niveau bas, c'est un signal
+
+152
+00:04:37,893 --> 00:04:38,773
+d'alerte.
+
+153
+00:04:38,773 --> 00:04:40,133
+Et demande au vendeur s'il fait
+
+154
+00:04:40,133 --> 00:04:41,493
+souvent l'appoint.
+
+155
+00:04:41,493 --> 00:04:42,213
+Quatre :
+
+156
+00:04:42,213 --> 00:04:43,573
+le tableau de bord.
+
+157
+00:04:43,573 --> 00:04:45,493
+Au démarrage et pendant l'essai,
+
+158
+00:04:45,493 --> 00:04:47,493
+aucun voyant ne doit rester allumé,
+
+159
+00:04:47,493 --> 00:04:48,813
+surtout pas celui de la pression
+
+160
+00:04:48,813 --> 00:04:50,228
+d'huile.
+
+161
+00:04:50,228 --> 00:04:51,828
+Et si tu tombes sur un PureTech
+
+162
+00:04:51,828 --> 00:04:53,748
+avec des factures, mais une courroie
+
+163
+00:04:53,748 --> 00:04:55,268
+jamais remplacée ?
+
+164
+00:04:55,268 --> 00:04:57,108
+Ce n'est pas forcément un refus.
+
+165
+00:04:57,108 --> 00:04:58,348
+Ça peut devenir un argument de
+
+166
+00:04:58,348 --> 00:04:59,428
+négociation :
+
+167
+00:04:59,428 --> 00:05:01,508
+un contrôle, voire un remplacement,
+
+168
+00:05:01,508 --> 00:05:03,828
+peut arriver, et tu le sais.
+
+169
+00:05:03,828 --> 00:05:06,668
+Sur criticauto.fr, le plan de négociation
+
+170
+00:05:06,668 --> 00:05:08,308
+te donne une offre de départ,
+
+171
+00:05:08,308 --> 00:05:10,708
+un objectif et un prix maximum,
+
+172
+00:05:10,708 --> 00:05:13,274
+calculés à partir du marché.
+
+173
+00:05:13,274 --> 00:05:14,754
+Et maintenant, la question que
+
+174
+00:05:14,754 --> 00:05:16,234
+je t'avais promise.
+
+175
+00:05:16,234 --> 00:05:17,594
+Demande au vendeur :
+
+176
+00:05:17,594 --> 00:05:18,994
+est-ce que la voiture est déjà
+
+177
+00:05:18,994 --> 00:05:20,554
+passée en garantie PureTech,
+
+178
+00:05:20,554 --> 00:05:23,114
+ou est-ce qu'un dossier a été refusé
+
+179
+00:05:23,114 --> 00:05:23,194
+?
+
+180
+00:05:23,194 --> 00:05:25,114
+Si un dossier a été refusé,
+
+181
+00:05:25,114 --> 00:05:26,474
+demande pourquoi.
+
+182
+00:05:26,474 --> 00:05:28,634
+Souvent, c'est un entretien manquant…
+
+183
+00:05:28,634 --> 00:05:30,514
+et ce problème-là, c'est toi qui
+
+184
+00:05:30,514 --> 00:05:32,402
+en hériteras.
+
+185
+00:05:32,402 --> 00:05:35,082
+Alors, faut-il fuir le PureTech
+
+186
+00:05:35,082 --> 00:05:35,202
+?
+
+187
+00:05:35,202 --> 00:05:37,362
+Non, pas systématiquement.
+
+188
+00:05:37,362 --> 00:05:39,042
+Un PureTech bien entretenu,
+
+189
+00:05:39,042 --> 00:05:40,802
+avec ses factures et une courroie
+
+190
+00:05:40,802 --> 00:05:42,695
+contrôlée ou déjà remplacée,
+
+191
+00:05:42,695 --> 00:05:44,189
+peut être un bon achat,
+
+192
+00:05:44,189 --> 00:05:45,802
+et sa mauvaise réputation peut
+
+193
+00:05:45,802 --> 00:05:47,549
+même t'aider à négocier.
+
+194
+00:05:47,549 --> 00:05:49,922
+Par contre, un PureTech sans historique,
+
+195
+00:05:49,922 --> 00:05:51,602
+avec un niveau d'huile bas et un
+
+196
+00:05:51,602 --> 00:05:53,442
+vendeur évasif…
+
+197
+00:05:53,442 --> 00:05:54,322
+là, oui :
+
+198
+00:05:54,322 --> 00:05:56,257
+tu passes ton chemin.
+
+199
+00:05:56,257 --> 00:05:57,617
+Tu as une annonce en vue ?
+
+200
+00:05:57,617 --> 00:06:00,137
+Colle-la sur criticauto.fr.
+
+201
+00:06:00,137 --> 00:06:01,937
+En une minute, tu as un verdict
+
+202
+00:06:01,937 --> 00:06:03,617
+sur le prix, les défauts connus
+
+203
+00:06:03,617 --> 00:06:05,377
+du modèle et de son moteur,
+
+204
+00:06:05,377 --> 00:06:06,977
+et les points à vérifier.
+
+205
+00:06:06,977 --> 00:06:08,657
+C'est gratuit, et le lien est dans
+
+206
+00:06:08,657 --> 00:06:09,884
+la description.
+
+207
+00:06:09,884 --> 00:06:11,457
+Et si cette vidéo t'a aidé,
+
+208
+00:06:11,457 --> 00:06:12,390
+abonne-toi :
+
+209
+00:06:12,390 --> 00:06:14,057
+chaque semaine, on décortique un
+
+210
+00:06:14,057 --> 00:06:15,857
+modèle ou un moteur, pour t'aider
+
+211
+00:06:15,857 --> 00:06:18,027
+à faire le bon choix dès le départ.
